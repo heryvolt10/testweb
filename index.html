@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yayasan Rumah Satu Hati | Pejuang Hati Indonesia</title>
+    <meta name="description"
+        content="Yayasan Rumah Satu Hati - Sosialisasi, edukasi, dan pendampingan untuk anak-anak dengan gangguan hati/liver di Indonesia.">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Iconify -->
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Web icon-->
+    <link rel="shortcut icon" type="image/png"
+        href="https://webtest.pejuanghatiindonesia.org/assets/images/org/app_logo_icon.png" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-brand">
+                <img src="https://webtest.pejuanghatiindonesia.org/assets/images/org/app_logo_icon.png"
+                    alt="Logo Rumah Satu Hati">
+                <span class="brand-text">Rumah Satu Hati</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+                <iconify-icon icon="tabler:menu-deep"></iconify-icon>
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-links my-auto">
+                    <li><a href="#" class="active">HOME</a></li>
+                    <li><a href="#profile">PROFILE</a></li>
+                    <li><a href="#program">PROGRAM</a></li>
+                    <li><a href="#donasi">DONASI</a></li>
+                </ul>
+                <div class="nav-cta ">
+                    <a href="#donasi" class="btn-hero-nav btn btn-primary">Donasi Sekarang</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero" id="home">
+        <div class="hero-pictures">
+            <img class="hero-picture active" src="assets/slide-1.png" alt="Bayi Kuning slide 1">
+            <img class="hero-picture" src="assets/slide-2.jpg" alt="Bayi Kuning slide 2">
+            <img class="hero-picture" src="assets/slide-3.jpg" alt="Bayi Kuning slide 3">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-container">
+            <div class="hero-content active">
+                <h1 class="hero-title">Bayi <br><span class="text-highlight">Kuning</span></h1>
+                <p class="hero-desc">Lebih dari 400 anak per tahun di Indonesia mengalami gangguan hati kronis yang
+                    sangat berbahaya. Ditandai dengan kulit dan matanya berwarna kuning.</p>
+                <div class="hero-actions">
+                    <a href="#profile" class="btn-hero-nav btn btn-primary">Baca Selengkapnya</a>
+                    <a href="#donasi" class="btn-hero-nav btn btn-info">Bantu Mereka</a>
+                </div>
+            </div>
+
+            <div class="hero-content">
+                <h1 class="hero-title">Transplantasi <br><span class="text-highlight">Hati</span></h1>
+                <p class="hero-desc">Banyak diantara bayi-bayi ini harus menjalani Transplantasi Hati karena hatinya
+                    telah mengalami kerusakan berat (sirosis). Hati yang rusak akan diganti dengan hati dari Pendonor.
+                </p>
+                <div class="hero-actions">
+                    <a href="#profile" class="btn-hero-nav btn btn-primary">Baca Selengkapnya</a>
+                    <a href="#donasi" class="btn-hero-nav btn btn-info">Bantu Mereka</a>
+                </div>
+            </div>
+            <div class="hero-content active">
+                <h1 class="hero-title">Ambulance <br><span class="text-highlight">Pejuang Hati</span></h1>
+                <p class="hero-desc">Lebih dari 400 anak per tahun di Indonesia mengalami gangguan hati kronis yang
+                    sangat berbahaya. Ditandai dengan kulit dan matanya berwarna kuning.</p>
+                <div class="hero-actions">
+                    <a href="#profile" class="btn-hero-nav btn btn-primary">Baca Selengkapnya</a>
+                    <a href="#donasi" class="btn-hero-nav btn btn-info">Bantu Mereka</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-socials">
+            <a href="#" aria-label="Instagram"><iconify-icon icon="tabler:brand-instagram"></iconify-icon></a>
+            <a href="#" aria-label="Facebook"><iconify-icon icon="tabler:brand-facebook"></iconify-icon></a>
+            <a href="#" aria-label="YouTube"><iconify-icon icon="tabler:brand-youtube"></iconify-icon></a>
+        </div>
+
+        <div class="hero-controls">
+            <div class="slider-dots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+
+
+    </header>
+
+    <!-- PROFILE SECTION -->
+    <section class="section profile-section" id="profile">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Tentang <span class="text-gradient">Rumah Satu Hati</span></h2>
+                <p class="section-subtitle">Mendedikasikan diri untuk masa depan yang lebih cerah bagi anak-anak
+                    Indonesia</p>
+            </div>
+
+            <div class="profile-grid">
+                <div class="profile-card reveal" style="--delay: 0.1s">
+                    <div class="card-icon">
+                        <iconify-icon icon="solar:users-group-rounded-line-duotone"></iconify-icon>
+                    </div>
+                    <h3>Sosialisasi</h3>
+                    <p>Yayasan yang melakukan sosialisasi secara masif mengenai bahaya gangguan hati pada anak sejak
+                        dini.</p>
+                    <a href="#" class="btn-link">Selengkapnya <iconify-icon
+                            icon="tabler:arrow-right"></iconify-icon></a>
+                </div>
+
+                <div class="profile-card reveal" style="--delay: 0.2s">
+                    <div class="card-icon">
+                        <iconify-icon icon="solar:book-bookmark-line-duotone"></iconify-icon>
+                    </div>
+                    <h3>Edukasi</h3>
+                    <p>Memberikan pemahaman mendalam kepada orang tua dan masyarakat tentang penanganan dan pencegahan.
+                    </p>
+                    <a href="#" class="btn-link">Selengkapnya <iconify-icon
+                            icon="tabler:arrow-right"></iconify-icon></a>
+                </div>
+
+                <div class="profile-card reveal" style="--delay: 0.3s">
+                    <div class="card-icon">
+                        <iconify-icon icon="solar:hand-heart-line-duotone"></iconify-icon>
+                    </div>
+                    <h3>Pendampingan</h3>
+                    <p>Mendampingi anak-anak penyintas gangguan hati/liver selama proses pengobatan hingga pemulihan.
+                    </p>
+                    <a href="#" class="btn-link">Selengkapnya <iconify-icon
+                            icon="tabler:arrow-right"></iconify-icon></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE / HISTORY SECTION -->
+    <section class="section history-section bg-light" id="sejarah">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Perjalanan <span class="text-gradient">Kami</span></h2>
+                <p class="section-subtitle">Jejak langkah perjuangan untuk hati yang lebih sehat</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-icon">
+                        <iconify-icon icon="solar:share-circle-line-duotone"></iconify-icon>
+                    </div>
+                    <div class="timeline-content card-glass">
+                        <span class="timeline-year">2015 - 2018</span>
+                        <h3>Komunitas Pejuang Hati</h3>
+                        <p>Hery, Dyah Putri dan Sutriyono membentuk Gerakan Pejuang Hati Indonesia. Gerakan ini
+                            bertujuan untuk mensosialisasikan gangguan hati terutama kondisi Atresia Bilier, donor hati,
+                            transplantasi hati dan membantu para penyintas gangguan hati di Indonesia.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-icon">
+                        <iconify-icon icon="solar:shield-user-line-duotone"></iconify-icon>
+                    </div>
+                    <div class="timeline-content card-glass">
+                        <span class="timeline-year">2015 - 2026</span>
+                        <h3>Mendampingi Transplantasi Hati</h3>
+                        <p>Memberikan bantuan untuk calon donor dan resipien yang akan menuju Transplantasi Hati.
+                            Bantuan berupa edukasi, pendampingan, biaya dan bantuan yang lainnya.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-icon">
+                        <iconify-icon icon="solar:buildings-3-line-duotone"></iconify-icon>
+                    </div>
+                    <div class="timeline-content card-glass">
+                        <span class="timeline-year">2017 - 2026</span>
+                        <h3>Membangun Rumah Singgah</h3>
+                        <p>Membangun Rumah Singgah Pejuang Hati yang bertujuan menjadi tempat tinggal sementara bagi
+                            para penyintas khususnya yang di luar Jabodetabek.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-icon">
+                        <iconify-icon icon="solar:medal-ribbons-star-line-duotone"></iconify-icon>
+                    </div>
+                    <div class="timeline-content card-glass">
+                        <span class="timeline-year">2019 - 2026</span>
+                        <h3>Yayasan Rumah Satu Hati</h3>
+                        <p>Dengan 3 nafas utama yaitu Sosialisasi - Edukasi - Pendampingan, Yayasan Rumah Satu Hati
+                            ingin menjadi bagian yang memajukan Transplantasi Hati di Indonesia serta membantu
+                            mempermudah jalan pengobatan bagi anak-anak penyintas gangguan hati.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFOGRAPHIC SECTION -->
+    <section class="section stats-section" id="infografis">
+
+        <div class="stats-bg-orb stats-bg-orb--1"></div>
+        <div class="stats-bg-orb stats-bg-orb--2"></div>
+        <div class="stats-bg-orb stats-bg-orb--3"></div>
+
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Dampak <span class="text-gradient">Nyata</span></h2>
+                <p class="section-subtitle">Angka yang menceritakan ribuan harapan baru yang kita rajut bersama</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card reveal" style="--delay: 0.1s">
+                    <div class="stat-icon bg-blue">
+                        <iconify-icon icon="solar:user-hand-up-line-duotone"></iconify-icon>
+                    </div>
+                    <div class="stat-info">
+                        <h4 class="stat-label">Total Pejuang Hati</h4>
+                        <div class="stat-value-group">
+                            <span class="stat-number">1,396</span>
+                            <span class="stat-unit">anak</span>
+                        </div>
+                        <p class="stat-desc">Data yang telah terhubung dan didampingi</p>
+                    </div>
+                </div>
+
+                <div class="stat-card reveal" style="--delay: 0.2s">
+                    <div class="stat-icon bg-red">
+                        <iconify-icon icon="solar:heart-angle-bold-duotone"></iconify-icon>
+                    </div>
+                    <div class="stat-info">
+                        <h4 class="stat-label">Transplantasi Hati</h4>
+                        <div class="stat-value-group">
+                            <span class="stat-number">80</span>
+                            <span class="stat-unit">anak</span>
+                        </div>
+                        <p class="stat-desc">Data anak yang terhubung dan sudah melakukan transplant</p>
+                    </div>
+                </div>
+
+                <div class="stat-card reveal" style="--delay: 0.3s">
+                    <div class="stat-icon bg-orange">
+                        <iconify-icon icon="solar:adhesive-plaster-2-line-duotone"></iconify-icon>
+                    </div>
+                    <div class="stat-info">
+                        <h4 class="stat-label">Menjalani Kasai</h4>
+                        <div class="stat-value-group">
+                            <span class="stat-number">367</span>
+                            <span class="stat-unit">anak</span>
+                        </div>
+                        <p class="stat-desc">Data anak yang terhubung dan sudah melakukan kasai</p>
+                    </div>
+                </div>
+
+                <div class="stat-card reveal" style="--delay: 0.4s">
+                    <div class="stat-icon bg-green">
+                        <iconify-icon icon="solar:bottle-line-duotone"></iconify-icon>
+                    </div>
+                    <div class="stat-info">
+                        <h4 class="stat-label">Bantuan Nutrisi</h4>
+                        <div class="stat-value-group">
+                            <span class="stat-number">4,328</span>
+                            <span class="stat-unit">box/kaleng</span>
+                        </div>
+                        <p class="stat-desc">Bantuan susu terkirim. Rata-rata harga susu kaleng Rp. 200.000 - Rp.
+                            300.000,-</p>
+                    </div>
+                </div>
+
+                <div class="stat-card reveal" style="--delay: 0.5s">
+                    <div class="stat-icon bg-purple">
+                        <iconify-icon icon="solar:backpack-line-duotone"></iconify-icon>
+                    </div>
+                    <div class="stat-info">
+                        <h4 class="stat-label">Perlengkapan Balita</h4>
+                        <div class="stat-value-group">
+                            <span class="stat-number">8,720</span>
+                            <span class="stat-unit">pcs/pack</span>
+                        </div>
+                        <p class="stat-desc">Bantuan perlengkapan bayi yang disesuaikan dengan kebutuhan</p>
+                    </div>
+                </div>
+
+                <div class="stat-card reveal" style="--delay: 0.6s">
+                    <div class="stat-icon bg-teal">
+                        <iconify-icon icon="solar:syringe-line-duotone"></iconify-icon>
+                    </div>
+                    <div class="stat-info">
+                        <h4 class="stat-label">Vitamin & Obat</h4>
+                        <div class="stat-value-group">
+                            <span class="stat-number">855</span>
+                            <span class="stat-unit">pcs/pack</span>
+                        </div>
+                        <p class="stat-desc">Bantuan berupa vitamin dan obat-obatan medis</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAM KEGIATAN SECTION (RUMAH ZAKAT STYLE) -->
+    <section class="section rz-programs-section bg-light" id="program">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Program <span class="text-gradient">Kami</span></h2>
+                <p class="section-subtitle">Fokus penyaluran donasi Anda untuk membantu pejuang hati di seluruh
+                    Indonesia.</p>
+            </div>
+
+            <div class="slider-wrapper reveal">
+                <button class="slider-btn prev-btn" id="programPrev" aria-label="Previous Program"><iconify-icon
+                        icon="solar:alt-arrow-left-line-duotone"></iconify-icon></button>
+
+                <div class="slider-viewport">
+                    <div class="rz-programs-slider" id="programSlider">
+                        <!-- Pilar 1 -->
+                        <div class="rz-program-item">
+                            <div class="rz-icon-wrapper bg-blue">
+                                <iconify-icon icon="solar:health-bold-duotone"></iconify-icon>
+                            </div>
+                            <h3 class="rz-program-title">Kesehatan & Medis</h3>
+                            <p class="rz-program-desc">Bantuan biaya pengobatan, operasional perawatan, hingga
+                                pendampingan proses transplantasi hati.</p>
+                        </div>
+
+                        <!-- Pilar 2 -->
+                        <div class="rz-program-item">
+                            <div class="rz-icon-wrapper bg-green">
+                                <iconify-icon icon="solar:bottle-bold-duotone"></iconify-icon>
+                            </div>
+                            <h3 class="rz-program-title">Pemenuhan Gizi</h3>
+                            <p class="rz-program-desc">Penyaluran bantuan susu khusus dan nutrisi untuk menjaga asupan
+                                gizi anak-anak pejuang hati.</p>
+                        </div>
+
+                        <!-- Pilar 3 -->
+                        <div class="rz-program-item">
+                            <div class="rz-icon-wrapper bg-orange">
+                                <iconify-icon icon="solar:home-bold-duotone"></iconify-icon>
+                            </div>
+                            <h3 class="rz-program-title">Rumah Singgah</h3>
+                            <p class="rz-program-desc">Fasilitas tempat tinggal sementara yang layak bagi pasien dan
+                                keluarga dari luar daerah.</p>
+                        </div>
+
+                        <!-- Pilar 4 -->
+                        <div class="rz-program-item">
+                            <div class="rz-icon-wrapper bg-purple">
+                                <iconify-icon icon="solar:users-group-two-rounded-bold-duotone"></iconify-icon>
+                            </div>
+                            <h3 class="rz-program-title">Edukasi Keluarga</h3>
+                            <p class="rz-program-desc">Memberikan pemahaman dan dukungan moril kepada orang tua dalam
+                                merawat anak dengan gangguan hati.</p>
+                        </div>
+
+                        <!-- Pilar 5 -->
+                        <div class="rz-program-item">
+                            <div class="rz-icon-wrapper bg-teal">
+                                <iconify-icon icon="solar:diploma-bold-duotone"></iconify-icon>
+                            </div>
+                            <h3 class="rz-program-title">Bantuan Pendidikan</h3>
+                            <p class="rz-program-desc">Beasiswa dan perlengkapan sekolah agar anak-anak pejuang hati
+                                tetap bisa meraih cita-cita.</p>
+                        </div>
+
+                        <!-- Pilar 6 -->
+                        <div class="rz-program-item">
+                            <div class="rz-icon-wrapper bg-red">
+                                <iconify-icon icon="solar:danger-triangle-bold-duotone"></iconify-icon>
+                            </div>
+                            <h3 class="rz-program-title">Tanggap Darurat</h3>
+                            <p class="rz-program-desc">Bantuan cepat tanggap untuk pasien dengan kondisi kritis yang
+                                membutuhkan penanganan segera.</p>
+                        </div>
+
+                        <!-- Pilar 7 -->
+                        <div class="rz-program-item">
+                            <div class="rz-icon-wrapper" style="background: linear-gradient(135deg, #eab308, #ca8a04);">
+                                <iconify-icon icon="solar:shop-bold-duotone"></iconify-icon>
+                            </div>
+                            <h3 class="rz-program-title">Pemberdayaan Ekonomi</h3>
+                            <p class="rz-program-desc">Bantuan modal usaha bagi keluarga pejuang hati agar dapat mandiri
+                                secara finansial.</p>
+                        </div>
+
+                        <!-- Pilar 8 -->
+                        <div class="rz-program-item">
+                            <div class="rz-icon-wrapper" style="background: linear-gradient(135deg, #ec4899, #be185d);">
+                                <iconify-icon icon="solar:heart-angle-bold-duotone"></iconify-icon>
+                            </div>
+                            <h3 class="rz-program-title">Trauma Healing</h3>
+                            <p class="rz-program-desc">Pemulihan psikologis bagi anak dan orang tua untuk melewati
+                                masa-masa sulit pasca operasi.</p>
+                        </div>
+                    </div>
+
+                    <button class="slider-btn next-btn" id="programNext" aria-label="Next Program"><iconify-icon
+                            icon="solar:alt-arrow-right-line-duotone"></iconify-icon></button>
+                </div>
+
+                <div class="text-center mt-5 reveal">
+                    <a href="#donasi" class="btn btn-primary btn-lg">Dukung Program Kami</a>
+                </div>
+            </div>
+    </section>
+
+    <!-- DONATION SECTION -->
+    <section class="section donation-section" id="donasi">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Mari <span class="text-gradient">Berdonasi</span></h2>
+                <p class="section-subtitle">Setiap uluran tangan Anda adalah pelita harapan bagi mereka.</p>
+            </div>
+
+            <div class="donation-card reveal card-glass">
+                <div class="donation-info text-center">
+                    <h3>Salurkan Donasi Melalui Rekening Resmi Kami</h3>
+                    <p class="donation-name">Atas nama: <strong>Yayasan Rumah Satu Hati</strong></p>
+                </div>
+
+                <div class="row ">
+                    <div class="col-md-6">
+
+                        <div class="bank-item">
+                            <div class="bank-logo bg-blue"><img src="assets/img/bca.png" alt="BCA"></div>
+                            <div class="bank-details">
+                                <span class="bank-name">Bank Central Asia (BCA)</span>
+                                <span class="bank-number">6340543210</span>
+                            </div>
+                        </div>
+
+                        <div class="bank-item">
+                            <div class="bank-logo bg-orange"><img src="assets/img/bni.png" alt="BNI"></div>
+                            <div class="bank-details">
+                                <span class="bank-name">Bank Negara Indonesia (BNI)</span>
+                                <span class="bank-number">1134688065</span>
+                            </div>
+                        </div>
+
+                        <div class="bank-item">
+                            <div class="bank-logo bg-teal"><img src="assets/img/mandiri.png" alt="Mandiri"></div>
+                            <div class="bank-details">
+                                <span class="bank-name">Bank Mandiri</span>
+                                <span class="bank-number">1330023878044</span>
+                            </div>
+                        </div>
+
+                        <div class="bank-item">
+                            <div class="bank-logo bg-green"><img src="assets/img/bsi.png" alt="BSI"></div>
+                            <div class="bank-details">
+                                <span class="bank-name">Bank Syariah Indonesia (BSI)</span>
+                                <span class="bank-number">1771770009</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- QRIS BCA -->
+                    <div class="col-md-6">
+                        <p class="qris-label text-center">SCAN QRIS</p>
+                        <div class="qris-card">
+                            <div class="qris-image-wrapper">
+                                <img src="assets/img/qris.jpeg" alt="QRIS BCA - Yayasan Rumah Satu Hati">
+                            </div>
+
+                            <p class="qris-hint">Scan menggunakan aplikasi e-wallet atau mobile banking Anda</p>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MAP SECTION -->
+    <section class="section map-section bg-light" id="lokasi">
+        <div class="row">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Lokasi <span class="text-gradient">Kami</span></h2>
+                <p class="section-subtitle">Kunjungi kami di Rumah Singgah Pejuang Hati</p>
+            </div>
+
+            <div class="map-wrapper reveal">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.641081506086!2d106.8707711!3d-6.178774999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f4404d2d5c95%3A0x28247d2d9968bad7!2sRumah%20Singgah%20Pejuang%20Hati%20Jakarta!5e0!3m2!1sid!2sid!4v1780951444497!5m2!1sid!2sid"
+                    width="100%" height="450" style="border:1px solid #dee2e6;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="section cta-section">
+        <div class="cta-background"></div>
+        <div class="container">
+            <div class="cta-content text-center reveal">
+                <h2 class="cta-title">Bersama Kita Bisa Membantu Mereka</h2>
+                <p class="cta-desc">Setiap donasi Anda memberikan harapan baru bagi anak-anak pejuang hati di seluruh
+                    Indonesia.</p>
+                <a href="#donasi" class="btn btn-light btn-lg cta-btn">Salurkan Donasi Anda</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="https://webtest.pejuanghatiindonesia.org/assets/images/org/app_logo_icon.png" alt="Logo"
+                        class="footer-logo">
+                    <h3 class="footer-title">Yayasan Rumah Satu Hati</h3>
+                    <p class="footer-address">
+                        <iconify-icon icon="solar:map-point-bold-duotone"></iconify-icon>
+                        Jl. Kenari 2 No.177, RT.10/RW.4, Kenari, Kec. Senen, Kota Jakarta Pusat, Jakarta 10430
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4 class="footer-heading">Menu Cepat</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#profile">Profile</a></li>
+                        <li><a href="#sejarah">Sejarah</a></li>
+                        <li><a href="#program">Program</a></li>
+                        <li><a href="#infografis">Infografis</a></li>
+                        <li><a href="#donasi">Donasi</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4 class="footer-heading">Kontak & Sosial Media</h4>
+                    <div class="contact-email">
+                        <iconify-icon icon="solar:mailbox-line-duotone"></iconify-icon>
+                        <a href="mailto:office@pejuanghatiindonesia.org">office@pejuanghatiindonesia.org</a>
+                    </div>
+
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Instagram"><img
+                                src="https://webtest.pejuanghatiindonesia.org/assets/images/icon/instagram.png"
+                                alt="Instagram"></a>
+                        <a href="#" class="social-icon" aria-label="Facebook"><img
+                                src="https://webtest.pejuanghatiindonesia.org/assets/images/icon/facebook.png"
+                                alt="Facebook"></a>
+                        <a href="#" class="social-icon" aria-label="YouTube"><img
+                                src="https://webtest.pejuanghatiindonesia.org/assets/images/icon/youtube.png"
+                                alt="YouTube"></a>
+                        <a href="#" class="social-icon" aria-label="WhatsApp"><img
+                                src="https://webtest.pejuanghatiindonesia.org/assets/images/icon/whatsapp.png"
+                                alt="WhatsApp"></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Yayasan Rumah Satu Hati. All rights reserved.</p>
+                <p class="design-credit">Redesigned with ❤️ for Pejuang Hati Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
