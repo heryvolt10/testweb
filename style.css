@@ -121,6 +121,7 @@ video {
 
 .section {
     padding: 6rem 0;
+
 }
 
 .bg-light {
@@ -395,7 +396,7 @@ video {
     color: white;
     line-height: 1.1;
     margin-bottom: 1.5rem;
-    font-family: 'Concert One', sans-serif;
+    font-family: 'Nunito', sans-serif;
 }
 
 .text-highlight {
@@ -962,6 +963,14 @@ video {
     /* added padding to prevent hover cutoff */
     margin: -20px -10px;
     /* negative margin to offset padding */
+}
+
+.donation-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('assets/slide-3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 .rz-programs-slider {
@@ -1710,5 +1719,62 @@ video {
 
     .next-btn {
         right: -10px;
+    }
+
+    /* Mobile Typography Adjustments */
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-desc {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .section-subtitle {
+        font-size: 1rem;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+
+    .cta-title {
+        font-size: 1.8rem;
+    }
+
+    .cta-desc {
+        font-size: 1rem;
+    }
+
+    .profile-card h3,
+    .timeline-content h3,
+    .rz-program-title {
+        font-size: 1.2rem;
+    }
+
+    /* Mobile Button Adjustments */
+    .btn-hero-nav {
+        padding: 0.6rem 1.2rem !important;
+        font-size: 0.9rem;
+    }
+
+    .cta-btn {
+        padding: 0.8rem 1.8rem;
+        font-size: 1rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+    
+    .hero-actions .btn-hero-nav {
+        width: 100%;
+        text-align: center;
     }
 }
